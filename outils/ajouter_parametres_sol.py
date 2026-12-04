@@ -67,7 +67,7 @@ REFERENCES = [
     ("CROPWAT_1992", "Smith, 1992",
      "Smith, M. (1992). CROPWAT: A computer program for irrigation planning and management (FAO Irrigation and "
      "Drainage Paper No. 46). Food and Agriculture Organization of the United Nations.",
-     "https://www.fao.org/land-water/databases-and-software/cropwat/en/"),
+     "https://www.fao.org/land-water/databases-and-software/cropwat/en"),
     ("RU_FRANCE_2019", "Román Dobarco et al., 2019",
      "Román Dobarco, M., Cousin, I., Le Bas, C., & Martin, M. P. (2019). Pedotransfer functions for predicting "
      "available water capacity in French soils, their applicability domain and associated uncertainty. "

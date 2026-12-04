@@ -75,8 +75,9 @@ REFERENCES = [
      "https://www.data.gouv.fr/datasets/donnee-secheresse-vigieau"),
     ("AGRESTE_RA2020", "Agreste, 2022",
      "Agreste. (2022). Recensement agricole 2020 : part de la superficie irriguée dans la SAU, par commune "
-     "[Jeu de données]. Ministère de l'Agriculture et de la Souveraineté alimentaire.",
-     "https://agreste.agriculture.gouv.fr/agreste-web/disaron/RA2020_CARTO/detail/"),
+     "[Jeu de données]. Ministère de l'Agriculture et de la Souveraineté alimentaire. Données communales "
+     "diffusées par le SDES (2023), L'irrigation des surfaces agricoles : évolution entre 2010 et 2020.",
+     "https://www.statistiques.developpement-durable.gouv.fr/lirrigation-des-surfaces-agricoles-evolution-entre-2010-et-2020"),
     ("BDTOPAGE", "IGN & OFB, 2026",
      "IGN, & Office français de la biodiversité. (2026). BD TOPAGE : tronçons hydrographiques, France "
      "métropolitaine [Jeu de données géographiques]. Sandre.",
