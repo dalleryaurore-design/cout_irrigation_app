@@ -2,6 +2,20 @@
 documentation/
 couts _irrigation.xlsx
 referentiel/*.backup-*.xlsx
+referentiel/*_ancien*.xlsx
+# Documents de tiers (droits de diffusion non acquis) : les sources sont listées dans ceresco_sgpe/sources_irrigation_sgpe.xlsx
+ceresco_sgpe/documents/
+# Installeur CROPWAT 8 (FAO) : à télécharger sur le site de la FAO
+CRW8/
+# Données sources non lues par l'application
+restrictions.csv
+bdgsf_classe_ru/
+# Fichiers de travail (R, Word, système)
+.Rhistory
+.RData
+.Rproj.user/
+Thumbs.db
+desktop.ini
 # Carte de réserve utile d'origine (640 Mo) : l'application lit sol/ru_sol_1km.tif (outils/preparer_sol.py)
 AWCr_mm_0_200.tif
 # Entrées journalières de la comparaison CropWat / MAELIA (8 Mo, régénérées par outils/comparer_modeles.py)
